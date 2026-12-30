@@ -23,6 +23,7 @@ export function validateIdentifier(
 
   const llpinPattern = /^[A-Z]{3}-[0-9]{4}$/
 
+  // Validate CIN
   if (cinPattern.test(input)) {
     return {
       id,
@@ -38,6 +39,7 @@ export function validateIdentifier(
     }
   }
 
+  // Validate LLPIN
   if (llpinPattern.test(input)) {
     return {
       id,
@@ -48,16 +50,20 @@ export function validateIdentifier(
     }
   }
 
+  // Classify invalid identifiers
   let error = 'Invalid identifier format'
 
-  if (/^[LU]/.test(input) && input.length !== 21) {
+  if (!input) {
+    error = 'Empty identifier'
+  } else if (/^[LU]/.test(input) && input.length !== 21) {
     error = `Invalid CIN length: expected 21 characters, received ${input.length}`
-  } else if (/^[A-Z]{3}/.test(input)) {
+  } else if (
+    input.includes('-') ||
+    /^[A-Z]{3}[0-9]{4}$/.test(input)
+  ) {
     error = 'Invalid LLPIN format. Expected format: AAA-1234'
   } else if (input.length === 21) {
     error = 'Invalid CIN structure. Check the character positions.'
-  } else if (!input) {
-    error = 'Empty identifier'
   }
 
   return {
