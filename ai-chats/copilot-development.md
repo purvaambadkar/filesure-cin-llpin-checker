@@ -1,6 +1,6 @@
 # Copilot development conversation
 
-**Status: PARTIAL — only the exposed portion of one session is reproduced.**
+**Status: PARTIAL — this is the earlier bounded excerpt. The complete recovered session transcript is in [copilot-project-upload.md](./copilot-project-upload.md).**
 
 **Source:** Copilot session “Project upload to filesure-cin-llpin-checker,” dated 2026-12-30.
 
