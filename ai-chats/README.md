@@ -1,17 +1,22 @@
 # AI conversation records
 
-This index covers every conversation-related file currently in this folder: five Markdown records and one filtered JSONL event export. **PARTIAL** means the original history was unavailable or only a bounded excerpt was accessible; missing messages have not been reconstructed. The recovered upload transcript is complete for that one session only; it is not a complete record of all AI activity for the assignment.
+This index covers the CIN Checker project documentation, every conversation-related Markdown file, and the filtered JSONL export in this folder. **Partial** or **missing** means the original history was unavailable; no missing messages or prompts have been reconstructed as original transcripts.
 
 | File | Format | Completeness | Contents |
 | --- | --- | --- |
-| [chatgpt-conversation.md](./chatgpt-conversation.md) | Markdown | **PARTIAL** | No ChatGPT transcript was accessible. No Copilot content is included. |
-| [copilot-architecture.md](./copilot-architecture.md) | Markdown | **PARTIAL** | No architecture discussion was present in the accessible Copilot sessions. |
-| [copilot-development.md](./copilot-development.md) | Markdown | **PARTIAL** | Earlier bounded excerpt retained. The recovered upload-session transcript is in [copilot-project-upload.md](./copilot-project-upload.md). |
-| [copilot-debugging.md](./copilot-debugging.md) | Markdown | **PARTIAL** | No debugging discussion was present in the accessible Copilot sessions. |
-| [copilot-project-upload.md](./copilot-project-upload.md) | Markdown | **COMPLETE FOR ONE SESSION ONLY** | Chronological transcript of the recovered GitHub upload session: 1 user prompt, 4 non-empty assistant responses, and 10 tool calls/results, including failed commands and corrections. The assignment-wide archive remains incomplete. |
-| [copilot-project-upload.events.jsonl](./copilot-project-upload.events.jsonl) | JSONL | **FILTERED EVENT EXPORT** | 33 conversation/tool events from the upload session, including empty assistant tool envelopes. Non-conversation session metadata is excluded; this is not an untouched raw session file. |
+| [CIN Checker Project.md](./CIN%20Checker%20Project.md) | Markdown | **Verified project documentation** | Purpose, features, architecture, setup, validation rules, and limitations |
+| [Submission Checklist.md](./Submission%20Checklist.md) | Markdown | **Submission tracker** | Verified evidence and remaining submission actions |
+| [chatgpt-conversation.md](./chatgpt-conversation.md) | Markdown | **MISSING** | No ChatGPT transcript was accessible |
+| [copilot-architecture.md](./copilot-architecture.md) | Markdown | **PARTIAL** | Verified architecture facts; no original architecture conversation found |
+| [copilot-development.md](./copilot-development.md) | Markdown | **PARTIAL** | Verified implementation summary and bounded upload-session excerpt |
+| [copilot-debugging.md](./copilot-debugging.md) | Markdown | **PARTIAL** | Verified command issue and test/build evidence; no original debugging transcript found |
+| [copilot-project-upload.md](./copilot-project-upload.md) | Markdown | **COMPLETE FOR ONE SESSION ONLY** | Chronological GitHub upload session transcript |
+| [copilot-ai-archive-session.md](./copilot-ai-archive-session.md) | Markdown | **COMPLETE FOR THREE STORED MESSAGE TURNS** | Original prompts and responses from a session organizing the AI conversation archive; stored tool interactions are unavailable |
+| [copilot-project-upload.events.jsonl](./copilot-project-upload.events.jsonl) | JSONL | **FILTERED EVENT EXPORT** | Conversation/tool events from the upload session |
 
 The full local source event log remains in Copilot's session-state folder and was not copied wholesale because it also contains session/runtime metadata outside the transcript. The filtered JSONL export preserves the conversation content and tool inputs/results. The separate VS Code `chatSessions` store found on this machine maps to a different workspace and contained no FileSure/CIN/LLPIN references.
+
+An additional local Copilot session-history record contained three user/assistant turns about archiving project conversations. Those stored messages are transcribed in [copilot-ai-archive-session.md](./copilot-ai-archive-session.md); tool-level interactions were not available in that record. No ChatGPT transcript was found.
 
 ## Export any additional VS Code Copilot sessions
 

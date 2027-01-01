@@ -1,75 +1,83 @@
-# React + TypeScript + Vite
+# CIN Checker / FileSure
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+CIN Checker is a React and TypeScript application for bulk structural validation of Indian CIN and LLPIN identifiers. It displays decoded CIN details and supports CSV export.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- Validate multiple CIN or LLPIN values, one per line.
+- Normalize lowercase CIN input to uppercase.
+- Identify CIN, LLPIN, and unknown formats.
+- Decode valid CIN listing, industry, state, year, and company type segments.
+- Display aggregate valid and invalid counts.
+- Export results to CSV.
+- Reset input and results.
 
-## React Compiler
+## Important limitation
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+The app performs structural format checks only. It does not query the MCA registry and does not verify registration or active company status.
 
-## Expanding the ESLint configuration
+## Technologies
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+- React 19
+- TypeScript 6
+- Vite 8
+- Tailwind CSS 4
+- Lucide React
+- Vitest 5
+- ESLint 10
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+## Run locally
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+From the project root, install dependencies and start the Vite development server:
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-
+```powershell
+npm.cmd install
+npm.cmd run dev
 ```
 
-You can also install [eslint-plugin-react-x](https://npmx.dev/package/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://npmx.dev/package/eslint-plugin-react-dom) for React-specific lint rules:
+Open the URL printed by Vite, usually `http://localhost:5173`.
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+`npm.cmd` avoids PowerShell's script-execution policy blocking `npm.ps1`. In other terminal environments, use `npm` in place of `npm.cmd`.
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+## Validation scripts
 
+```powershell
+npm.cmd test
+npm.cmd run lint
+npm.cmd run build
 ```
+
+Verified locally:
+
+- 6 Vitest tests passed.
+- ESLint passed.
+- Production build passed.
+
+## Project structure
+
+```text
+src/
+  App.tsx           Main interface and CSV export
+  validator.ts      CIN/LLPIN validation
+  validator.test.ts Unit tests
+  main.tsx          React entry point
+  index.css         Global styles
+ai-chats/           Project and AI-assistance documentation
+```
+
+## Documentation
+
+- [Detailed project overview](ai-chats/CIN%20Checker%20Project.md)
+- [Submission checklist](ai-chats/Submission%20Checklist.md)
+- [AI conversation archive](ai-chats/README.md)
+
+## Example identifiers
+
+```text
+L17110MH1973PLC019786
+AAA-1234
+```
+
+## GitHub repository
+
+https://github.com/purvaambadkar/filesure-cin-llpin-checker

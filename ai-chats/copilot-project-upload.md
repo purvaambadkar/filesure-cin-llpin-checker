@@ -1,5 +1,21 @@
 # Copilot project-upload session
 
+## Verified repository and upload details
+
+| Item | Verified value |
+| --- | --- |
+| Repository | https://github.com/purvaambadkar/filesure-cin-llpin-checker |
+| Branch | `main` |
+| Initial commit | `42c38892ad060001896a477cb1372ad0111ba2d1` |
+| Initial commit subject | `Initial project upload` |
+| Remote | `origin` |
+| Repository state at original upload | Empty remote and no local Git repository |
+| Upload result | Initial branch pushed successfully |
+
+The upload session initialized Git, added a repository-specific GitHub noreply identity, configured `origin`, staged project files, committed 21 files, and pushed `main`. Generated `node_modules` and `dist` directories were excluded by `.gitignore`.
+
+This information is reconstructed or verified from the original session transcript below and local Git metadata.
+
 **Completeness:** Complete for this completed Copilot session, based on its local event log.
 **Source:** Local Copilot session `e089e838-d096-48d8-be34-9fe7af31f7b5`, titled "https://github.com/purvaambadkar/filesure-cin-llpin-checker.git upload on this."
 **Counts:** 1 user prompt; 4 non-empty assistant responses; 10 tool calls and 10 tool results. The source also contains 8 empty assistant tool-request envelopes; their corresponding tool inputs and results are shown below.
