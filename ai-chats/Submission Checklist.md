@@ -19,10 +19,10 @@ Use this checklist to track submission evidence. Items marked **Verified** were 
 | [x] | Project README available | [README.md](../README.md) |
 | [x] | Detailed project overview available | [CIN Checker Project.md](./CIN%20Checker%20Project.md) |
 | [x] | AI chat archive index available | [README.md](./README.md) |
-| [x] | ChatGPT status explicitly documented | [chatgpt-conversation.md](./chatgpt-conversation.md) |
+| [x] | Available ChatGPT message records preserved | [chatgpt-conversation.md](./chatgpt-conversation.md) and [chatgpt-submission-guidance.md](./chatgpt-submission-guidance.md); session completeness is unverified |
 | [x] | Copilot records separated by topic | Architecture, debugging, development, and upload records |
 | [x] | Add assignment-specific screenshots | [Desktop](../evidence/desktop-validation.png) and [mobile](../evidence/mobile-validation.png) browser captures |
-| [ ] | Export and include the final complete AI chat if required | Add native exports or raw JSON; do not replace originals |
+| [ ] | Add remaining native AI exports and share links | Complete the archive if other AI sessions exist; add public share links requested by the submission form |
 
 ## Testing and quality
 
@@ -42,20 +42,31 @@ Use this checklist to track submission evidence. Items marked **Verified** were 
 | [x] | Repository URL is known | https://github.com/purvaambadkar/filesure-cin-llpin-checker |
 | [x] | Initial repository upload is verified | Initial commit `42c38892ad060001896a477cb1372ad0111ba2d1` |
 | [x] | `main` is the configured branch | Verified local tracking of `origin/main` |
-| [ ] | Final documentation edits are committed and pushed | Commit and push this documentation update |
 | [x] | Repository is publicly accessible | Unauthenticated GitHub API returned `private: false`; default branch is `main` |
 | [x] | Repository URL is included in this report | https://github.com/purvaambadkar/filesure-cin-llpin-checker |
+
+## FileSure take-home submission requirements
+
+| Status | Requirement | Evidence or action |
+| --- | --- | --- |
+| [ ] | Public live-page URL | No deployed URL is documented in the repository. Deploy the app and verify it opens without sign-in; localhost is not acceptable. |
+| [x] | Public code repository | https://github.com/purvaambadkar/filesure-cin-llpin-checker |
+| [ ] | Public AI-chat share links | The submission form requests a share URL for each chat; no share URLs are recorded. |
+| [ ] | 5-10 minute project video | Record screen, face, and voice; share a link viewable without sign-in. No video is present in the repository. |
+| [ ] | Complete AI conversation archive | Two ChatGPT message records and two Copilot records are available here. Original application-development, architecture, and debugging chats were not found; add any exports that exist. |
+| [ ] | One-time submission form | Submit only after the live page, repository, AI links, and video have been checked for public access. |
 
 ## AI assistance record
 
 | Status | Requirement | Evidence or action |
 | --- | --- | --- |
+| [x] | ChatGPT project-assistance messages preserved | 91 user and 91 ChatGPT message blocks; signed attachment URL values redacted and source-session completeness unverified |
+| [x] | ChatGPT submission-guidance messages preserved | 3 user and 3 ChatGPT message blocks; source-session completeness unverified |
 | [x] | Upload-session transcript preserved | [copilot-project-upload.md](./copilot-project-upload.md) |
 | [x] | Filtered upload-session event export preserved | [copilot-project-upload.events.jsonl](./copilot-project-upload.events.jsonl) |
 | [x] | Additional available Copilot archive-session messages preserved | [copilot-ai-archive-session.md](./copilot-ai-archive-session.md) |
-| [ ] | ChatGPT transcript exported | Original conversation is missing |
 | [ ] | Other Copilot implementation or debugging transcripts exported | No architecture or debugging transcript was found in the accessible session history |
-| [ ] | Any additional required AI-tool records added | Export any relevant session before the final submission |
+| [ ] | Public AI-chat share links added | Generate and test share links for the relevant conversations |
 
 ## Submission package
 
@@ -64,5 +75,7 @@ Use this checklist to track submission evidence. Items marked **Verified** were 
 - [x] Screenshots or demo evidence
 - [x] Automated test, build, and lint checks passed
 - [x] GitHub repository URL identified
-- [ ] Any instructor-required ChatGPT export
+- [ ] Live public page URL
+- [ ] Public AI-chat share links
+- [ ] 5-10 minute project video
 - [ ] Any instructor-required Copilot transcript exports
